@@ -14,7 +14,7 @@ Cyber security has become critical to organizations worldwide as cyber threats g
  
 The five core principles of zero trust are Identity, Devices, Networks, Applications and Workloads, and Data. Each of these principles is critical to successfully implementing the zero-trust security model.
  
-1) Identity
+**1) Identity**
  
 > * The first principle of the zero-trust security model is identity. 
 
@@ -26,7 +26,7 @@ The five core principles of zero trust are Identity, Devices, Networks, Applicat
  
 > * This approach ensures that only authorized users and devices can access sensitive data and applications.
  
-2) Devices
+**2) Devices**
  
 > * The second principle of the zero-trust security model is devices.
  
@@ -38,7 +38,7 @@ The five core principles of zero trust are Identity, Devices, Networks, Applicat
 
 > * This approach ensures that only authorized devices can access sensitive data and applications.
  
-3) Networks
+**3) Networks**
  
 > * The third principle of the zero-trust security model is networks.  
 
@@ -52,7 +52,7 @@ The five core principles of zero trust are Identity, Devices, Networks, Applicat
   
 > * Networks must also be segregated to prevent lateral movement, allowing attackers to move laterally within the network and gain access to sensitive data and applications.
  
-4) Applications and Workloads
+**4) Applications and Workloads**
  
 > * The fourth principle of the zero-trust security model is applications and workloads.
   
@@ -66,7 +66,7 @@ The five core principles of zero trust are Identity, Devices, Networks, Applicat
   
 > * In addition, organizations must welcome external vulnerability reports to identify weaknesses in their cybersecurity model.
  
-5) Data 
+**5) Data** 
 
 > * The fifth principle of the zero-trust security model is data.
   
